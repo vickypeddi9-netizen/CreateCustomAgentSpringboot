@@ -34,6 +34,7 @@ jobs:
         GITHUB_TOKEN: ${{ github.token }}
   test:
     runs-on: windows-latest
+    needs: build
     steps :
     - uses: actions/checkout@v4
     - name: Set up JDK 11
