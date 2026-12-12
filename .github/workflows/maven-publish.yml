@@ -4,12 +4,11 @@
 name: CICDSpringbootapplication
 
 on:
-  release:
-    types: [created]
-
+  push:
+    branches:
+      - main
 jobs:
   build:
-
     runs-on: ubuntu-latest
     permissions:
       contents: read
