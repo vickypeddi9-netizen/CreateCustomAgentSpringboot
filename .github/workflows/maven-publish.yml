@@ -6,6 +6,7 @@ name: CICDSpringbootapplication
 on:
   push:
     branches:
+      - review
       - main
 jobs:
   build:
