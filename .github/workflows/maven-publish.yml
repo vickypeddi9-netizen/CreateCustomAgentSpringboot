@@ -7,10 +7,9 @@ on:
   push:
     branches:
       - review
-
+      - main
 jobs:
   build:
-
     runs-on: ubuntu-latest
     permissions:
       contents: read
