@@ -4,8 +4,9 @@
 name: CICDSpringbootapplication
 
 on:
-  release:
-    types: [created]
+  push:
+    branches:
+      - review
 
 jobs:
   build:
